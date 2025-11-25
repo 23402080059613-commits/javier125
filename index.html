@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Navidad</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: linear-gradient(to bottom, #c40000, #8b0000);
+            color: white;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        header {
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            text-shadow: 0 0 10px gold;
+            font-family: "Georgia", serif;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 15px;
+            width: 80%;
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 20px 30px;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-bottom: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Animación de nieve */
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            color: white;
+            font-size: 1.5rem;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(110vh) rotate(360deg);
+            }
+        }
+
+        #contador {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #ffe680;
+            margin-top: 15px;
+            text-shadow: 0 0 5px black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🎄 ¡Feliz Navidad! 🎁</h1>
+        <p>Te deseamos unas fiestas llenas de alegría, paz y momentos mágicos.</p>
+    </header>
+
+    <div class="card">
+        <h2>✨ Mensaje Especial</h2>
+        <p>
+            Que la magia de la Navidad ilumine tu hogar y tu corazón.  
+            Que el próximo año esté lleno de aventuras, risas y sueños cumplidos.
+        </p>
+        <p style="font-size:1.2rem; font-weight:bold;">¡Felices Fiestas! ❤️</p>
+
+        <!-- Contador de visitas -->
+        <div id="contador">Cargando visitas...</div>
+    </div>
+
+    <footer>
+        © 2025 – Página navideña creada con cariño 🎅
+    </footer>
+
+    <!-- Generador de nieve -->
+    <script>
+        function createSnowflake() {
+            const snowflake = document.createElement("div");
+            snowflake.classList.add("snowflake");
+            snowflake.textContent = "❄";
+            snowflake.style.left = Math.random() * 100 + "vw";
+            snowflake.style.animationDuration = 5 + Math.random() * 5 + "s";
+            snowflake.style.opacity = Math.random();
+
+            document.body.appendChild(snowflake);
+            setTimeout(() => snowflake.remove(), 10000);
+        }
+        setInterval(createSnowflake, 200);
+
+
+        /* CONTADOR DE VISITAS LOCAL */
+        let visitas = localStorage.getItem("visitasNavidad");
+
+        if (!visitas) {
+            visitas = 0;
+        }
+
+        visitas++;
+        localStorage.setItem("visitasNavidad", visitas);
+
+        document.getElementById("contador").innerText =
+            "👀 Visitas en este navegador: " + visitas;
+    </script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Navidad</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: linear-gradient(to bottom, #c40000, #8b0000);
+            color: white;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        header {
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            text-shadow: 0 0 10px gold;
+            font-family: "Georgia", serif;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 15px;
+            width: 80%;
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 20px 30px;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-bottom: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Animación de nieve */
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            color: white;
+            font-size: 1.5rem;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(110vh) rotate(360deg);
+            }
+        }
+
+        #contador {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #ffe680;
+            margin-top: 15px;
+            text-shadow: 0 0 5px black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🎄 ¡Feliz Navidad! 🎁</h1>
+        <p>Te deseamos unas fiestas llenas de alegría, paz y momentos mágicos.</p>
+    </header>
+
+    <div class="card">
+        <h2>✨ Mensaje Especial</h2>
+        <p>
+            Que la magia de la Navidad ilumine tu hogar y tu corazón.  
+            Que el próximo año esté lleno de aventuras, risas y sueños cumplidos.
+        </p>
+        <p style="font-size:1.2rem; font-weight:bold;">¡Felices Fiestas! ❤️</p>
+
+        <!-- Contador de visitas -->
+        <div id="contador">Cargando visitas...</div>
+    </div>
+
+    <footer>
+        © 2025 – Página navideña creada con cariño 🎅
+    </footer>
+
+    <!-- Generador de nieve -->
+    <script>
+        function createSnowflake() {
+            const snowflake = document.createElement("div");
+            snowflake.classList.add("snowflake");
+            snowflake.textContent = "❄";
+            snowflake.style.left = Math.random() * 100 + "vw";
+            snowflake.style.animationDuration = 5 + Math.random() * 5 + "s";
+            snowflake.style.opacity = Math.random();
+
+            document.body.appendChild(snowflake);
+            setTimeout(() => snowflake.remove(), 10000);
+        }
+        setInterval(createSnowflake, 200);
+
+
+        /* CONTADOR DE VISITAS LOCAL */
+        let visitas = localStorage.getItem("visitasNavidad");
+
+        if (!visitas) {
+            visitas = 0;
+        }
+
+        visitas++;
+        localStorage.setItem("visitasNavidad", visitas);
+
+        document.getElementById("contador").innerText =
+            "👀 Visitas en este navegador: " + visitas;
+    </script>
+
+</body>
+</html>
